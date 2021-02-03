@@ -14,5 +14,4 @@ This is a very simple idea.
 4. Add as many files as you want
 
 ## Perspective
-* Currently there is no way to delete a file  in the project... to do so you must access the porquin_file which the default path is in the config.conf file using SQL.  but don't worry..its in progress.
-* 
+* I don't know... gib ideas!
